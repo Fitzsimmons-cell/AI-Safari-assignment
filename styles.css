@@ -1,0 +1,112 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body */
+body {
+  line-height: 1.6;
+  background: whitesmoke;
+  color: black;
+}
+
+/* Header */
+header {
+  text-align: center;
+  background: darkblue;
+  color: white;
+  padding: 40px 20px;
+}
+
+header .logo {
+  width: 120px;
+  margin-bottom: 10px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+}
+
+header .tagline {
+  font-size: 1.2rem;
+  margin: 10px 0;
+  color: lightgray;
+}
+
+/* Navigation */
+nav ul {
+  list-style: none;
+  margin-top: 15px;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: gold;
+}
+
+/* Section Styles */
+section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+#services ul {
+  list-style: none;
+  padding: 0;
+}
+
+#services li {
+  margin: 10px 0;
+  font-size: 1.1em;
+}
+
+/* Blog */
+#blog article {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 600px;
+  margin: auto;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+#blog a {
+  display: inline-block;
+  margin-top: 10px;
+  color: darkblue;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#blog a:hover {
+  color: red;
+}
+
+/* Instagram */
+#instagram img {
+  border-radius: 50%;
+  margin-top: 15px;
+  border: 3px solid darkblue;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: darkblue;
+  color: white;
+}
